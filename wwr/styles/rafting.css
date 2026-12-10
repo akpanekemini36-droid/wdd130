@@ -49,6 +49,11 @@ header {
     padding: 10px 20px;
 }
 
+header img {
+    width: 100px;
+    justify-self: start;
+}
+
 nav ul {
     list-style-type: none;
     display: flex;
@@ -61,12 +66,23 @@ nav ul li a {
     font-weight: bold;
 }
 
+header nav li {
+    border: 1px solid var(--accent2-color);
+    padding: 8px 0;
+}
+
 footer {
     background-color: var(--primary-color);
     color: var(--accent2-color);
     text-align: center;
     padding: 20px;
     margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+
+footer p {
+    flex: 1;
 }
 
 .socialmedia {
@@ -82,6 +98,9 @@ footer {
 .socialmedia img {
     width: 30px;
     height: auto;
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 3px;
 }
 
 .hero {
@@ -94,7 +113,7 @@ footer {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -119,12 +138,7 @@ h1 {
     margin: 0 0 10px 15px;
 }
 
-/* About page: logo, history and photo gallery */
-header img {
-    width: 100px;
-    height: auto;
-}
-
+/* About page */
 section h2 {
     text-align: center;
     margin-bottom: 16px;
@@ -142,6 +156,7 @@ section h2 {
     height: auto;
 }
 
+/* Photo rows: About and Contact pages */
 .gallery {
     display: flex;
     flex-wrap: wrap;
@@ -160,21 +175,82 @@ section h2 {
     object-fit: cover;
 }
 
-.socialmedia img {
-    background-color: #fff;
-    border-radius: 4px;
-    padding: 3px;
+/* Contact page */
+.company {
+    text-align: center;
+    margin-top: 16px;
 }
 
-header img {
-    justify-self: start;
+.company a {
+    color: var(--accent1-color);
 }
 
-footer {
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 0 16px;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    border: 0;
+}
+
+form {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    gap: 8px;
 }
 
-footer p {
-    flex: 1;
+input[type="text"],
+input[type="email"],
+textarea,
+button {
+    padding: 8px;
+    font: inherit;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border: 0;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: 0;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--accent1-color);
+}
+
+.team {
+    background-color: #f4f4f4;
+    border: 1px solid var(--accent1-color);
+}
+
+@media (max-width: 600px) {
+    .contact,
+    .history-content {
+        grid-template-columns: 1fr;
+    }
+
+    header,
+    footer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav ul {
+        font-size: 0.8rem;
+    }
 }
