@@ -238,6 +238,133 @@ button:hover {
     border: 1px solid var(--accent1-color);
 }
 
+/* Home and Trips pages */
+.home-hero h1 {
+    top: auto;
+    bottom: 20px;
+}
+
+.cta {
+    text-align: center;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.cta h2 {
+    color: var(--accent1-color);
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: var(--accent1-color);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: center;
+    margin: 16px;
+}
+
+.features img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.features section {
+    margin: 0;
+}
+
+.newsletter {
+    background-color: #f4f4f4;
+    border: 1px solid var(--accent1-color);
+    text-align: center;
+}
+
+.newsletter form {
+    display: grid;
+    grid-template-columns: auto 1fr auto 1fr auto;
+    align-items: center;
+    margin: 0 16px 8px;
+}
+
+.newsletter input {
+    min-width: 0;
+}
+
+.intro {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.trips {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 0 16px;
+}
+
+.trips article {
+    margin: 0;
+    padding: 0 0 8px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.trips img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.trips h2 {
+    margin: 12px 16px 0;
+}
+
+.trips p {
+    margin: 0 8px;
+}
+
+.trips ul {
+    margin: 0 16px 8px 32px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px 4px;
+    border: 1px solid var(--accent1-color);
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
 @media (max-width: 600px) {
     .contact,
     .history-content {
@@ -252,5 +379,30 @@ button:hover {
 
     nav ul {
         font-size: 0.8rem;
+    }
+
+    .features,
+    .trips {
+        grid-template-columns: 1fr;
+    }
+
+    .features img:last-child {
+        grid-row: 3;
+    }
+
+    .newsletter form {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 0.75rem;
+    }
+
+    .hero article {
+        position: static;
+        margin: 0;
+        border-radius: 0;
+        background-color: #fff;
+        display: flow-root;
     }
 }
