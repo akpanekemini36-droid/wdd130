@@ -6,6 +6,12 @@ header {
     color: white;
 }
 
+main {
+    max-width: 840px;
+    width: 70%;
+    margin: 0 auto;
+}
+
 h1 {
     text-align: center;
 }
@@ -20,9 +26,29 @@ img {
     margin-bottom: 10px;
 }
 
+main img {
+    width: 150px;
+    height: auto;
+}
+
+aside {
+    width: 20rem;
+    margin: 1rem;
+    border: 1px solid rgb(0 0 0 / 0.2);
+    padding: 1rem;
+    background-color: #eee;
+    color: #333;
+    text-align: center;
+}
+
+aside img {
+    width: 200px;
+    height: auto;
+}
+
 section {
-    width: 80%;
-    margin: auto;
+    width: auto;
+    margin: 0 0 10px;
     background: #dcdcdc;
     padding: 10px;
     margin-bottom: 10px;
@@ -34,10 +60,16 @@ h2 {
     color: black;
 }
 
+p {
+    padding: 0;
+}
+
 footer {
     background: #2f3e46;
     text-align: center;
     width: 70%;
     margin: auto;
+    margin-top: 15px;
+    border-top: 1px solid #000;
     color: white;
 }
