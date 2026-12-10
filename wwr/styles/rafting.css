@@ -21,7 +21,7 @@ body {
 header,
 main,
 footer {
-    width: 840px;
+    max-width: 840px;
     margin: 0 auto;
 }
 
@@ -99,8 +99,7 @@ h1 {
     width: 100%;
     padding: 16px;
     text-align: center;
-    opacity: 0.7;
-    background-color: var(--accent1-color);
+    background-color: rgba(38, 70, 83, 0.8);
     color: #fff;
 }
 
@@ -117,4 +116,51 @@ h1 {
     float: right;
     width: 125px;
     margin: 0 0 10px 15px;
+}
+
+/* About page: logo, history and photo gallery */
+header img {
+    width: 100px;
+    height: auto;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.history-content {
+    display: grid;
+    grid-template-columns: 1fr 200px 1fr;
+    gap: 16px;
+    align-items: center;
+}
+
+.history-content img {
+    width: 100%;
+    height: auto;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 16px;
+}
+
+.gallery figure {
+    width: 130px;
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.socialmedia img {
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 3px;
 }
